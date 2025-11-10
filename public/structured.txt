@@ -1,0 +1,18 @@
+KuryenteCalc/
+├── node_modules/
+├── public/
+│   ├── index.html
+│   ├── manifest.json
+│   ├── sw.js
+│   ├── icon-192.png
+│   └── icon-512.png
+├── src/
+│   ├── App.js          ← Replace with corrected version
+│   ├── index.js        ← Add CSS import
+│   └── index.css       ← CREATE THIS (missing)
+├── .gitignore
+├── package.json        ← Replace with corrected version
+├── postcss.config.js   ← CREATE THIS (missing)
+├── tailwind.config.js  ← CREATE THIS (missing)
+├── LICENSE.md
+└── kuryentecalc-full-logo.png
